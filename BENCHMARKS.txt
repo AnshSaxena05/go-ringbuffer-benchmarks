@@ -1,0 +1,15 @@
+goos: linux
+goarch: amd64
+pkg: github.com/AnshSaxena05/go-ringbuffer-benchmarks
+cpu: Intel(R) Xeon(R) Platinum 8375C CPU @ 2.90GHz
+BenchmarkMutexBuffer     	78614438	        30.04 ns/op
+BenchmarkMutexBuffer     	78504580	        30.04 ns/op
+BenchmarkMutexBuffer     	79576525	        30.05 ns/op
+BenchmarkBufferedChannel 	63697365	        37.54 ns/op
+BenchmarkBufferedChannel 	63838474	        37.87 ns/op
+BenchmarkBufferedChannel 	59840506	        37.94 ns/op
+BenchmarkSPSCRing        	99128191	        23.92 ns/op
+BenchmarkSPSCRing        	99477110	        23.87 ns/op
+BenchmarkSPSCRing        	91655426	        23.85 ns/op
+PASS
+ok  	github.com/AnshSaxena05/go-ringbuffer-benchmarks	21.416s
